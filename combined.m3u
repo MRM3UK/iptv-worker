@@ -49,6 +49,11 @@ http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsAwaBLPVxQFk98d-ZojYX86g/ts
 http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA06U3q4n_iIyTNl59S5xOPk/ts
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/imagea02f4314e761661d.png" group-title="Bangladesh News",Ekattor TV
 http://103.165.93.31:8095/ekattorTv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="BIGG BOSS 24X7 HINDI HD" tvg-logo="https://i.ibb.co/gbF1bDzk/Chat-GPT-Image-Sep-8-2026-12-17-11-AM.png" group-title="BIGG BOSS 24X7",BIGG BOSS 24X7 HINDI HD
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/796266.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BIGG BOSS 24X7 HINDI FHD" tvg-logo="https://i.ibb.co/gbF1bDzk/Chat-GPT-Image-Sep-8-2026-12-17-11-AM.png" group-title="BIGG BOSS 24X7",BIGG BOSS 24X7 HINDI FHD
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/796272.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/88/Channel-i.svg/500px-Channel-i.svg.png" group-title="Bangladesh News",Channel i
 http://circleplaylists.geoclaster.xyz:8082/CHANNAL-I/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/500px-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png" group-title="Bangladesh News",DBC News
@@ -204,7 +209,6 @@ https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Rtv_bangladesh.svg/500px-Rtv_bangladesh.svg.png" group-title="Bangladesh Entertainment",RTV
 http://circleplaylists.geoclaster.xyz:8082/RTV/index.m3u8
-
 #Remove
 #EXTINF:-1, Ekushey TV
 #EXTINF:-1, Deshe Bideshe
@@ -1022,4 +1026,4 @@ https://playerso.top/embed2.php?id=crich2
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:20:30 AM 14-12-2026
+# last_update: 01:50:30 AM 15-12-2026
